@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Buscador de CEP</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="container">
+    <h1>Buscador de CEP</h1>
+    <p class="subtitle">Digite o CEP e veja rua, bairro e cidade.</p>
+
+    <form id="cep-form" aria-busy="false">
+      <div class="input-group">
+        <label for="cep-input">CEP</label>
+        <input
+          type="text"
+          id="cep-input"
+          name="cep"
+          inputmode="numeric"
+          autocomplete="postal-code"
+          placeholder="88010-000"
+          maxlength="9"
+          pattern="\d{5}-?\d{3}"
+          title="Informe 8 dígitos, com ou sem hífen"
+          required
+        >
+        <button type="submit" id="btn-buscar">Buscar</button>
+      </div>
+    </form>
+
+    <p id="mensagem-erro" class="erro hidden" role="alert"></p>
+
+    <div id="resultado" class="resultado hidden" aria-live="polite">
+      <div class="campo">
+        <label for="logradouro">Logradouro</label>
+        <input type="text" id="logradouro" readonly>
+      </div>
+      <div class="campo">
+        <label for="bairro">Bairro</label>
+        <input type="text" id="bairro" readonly>
+      </div>
+      <div class="campo">
+        <label for="cidade">Cidade</label>
+        <input type="text" id="cidade" readonly>
+      </div>
+      <div class="campo">
+        <label for="uf">Estado (UF)</label>
+        <input type="text" id="uf" readonly>
+      </div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
