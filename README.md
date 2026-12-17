@@ -1,4 +1,4 @@
-# Brazil ZIP Code Lookup
+# Zip-code-finder-br
 
 Web app to look up Brazilian addresses using a postal code (CEP), built with HTML, CSS, and JavaScript.
 
