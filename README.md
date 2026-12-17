@@ -1,12 +1,12 @@
-# Buscador de CEP
+# Brazil ZIP Code Lookup
 
-Site para consultar endereços a partir de um CEP usando HTML, CSS e JavaScript.
+Web app to look up Brazilian addresses using a postal code (CEP), built with HTML, CSS, and JavaScript.
 
-Fiz esse projeto para praticar requisições assíncronas e manipulação do DOM.
+I built this project to practice async requests and DOM manipulation.
 
-## O que faz
-- Busca rua, bairro, cidade e estado pelo CEP
-- Valida o formato digitado e avisa se o CEP não existir
+## What it does
+- Fetches street, neighborhood, city, and state from a ZIP code
+- Validates the input format and shows a message if the code isn't found
 
-## Como rodar
-Só baixar os arquivos (ou clonar o repositório) e abrir o `index.html` no navegador.
+## How to run
+Download the files (or clone this repo) and open `index.html` in your browser.
